@@ -1,12 +1,16 @@
-# 🏠 好家在 CareCompanion
+<div align="center">
+  <img src="./public/app-icon.png" alt="好家在 CareCompanion App Icon" width="110" />
+  <h1>好家在 CareCompanion</h1>
+  <p><strong>全齡家庭陪診與用藥領藥協作服務</strong> — 讓輪班陪診不漏接、慢箋領藥不撲空。</p>
 
-**全齡家庭陪診與用藥領藥協作服務** — 讓輪班陪診不漏接、慢箋領藥不撲空。
-
-![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
-![Gemini AI](https://img.shields.io/badge/Google_Gemini-AI-4285F4?logo=google&logoColor=white)
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-15-black?logo=next.js" alt="Next.js 15" />
+    <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
+    <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5.9" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+    <img src="https://img.shields.io/badge/Google_Gemini-AI-4285F4?logo=google&logoColor=white" alt="Google Gemini AI" />
+  </p>
+</div>
 
 > 打造台灣跨代家庭的「**紀錄看診結果 → 一鍵分享家屬 → 慢箋領藥提醒**」一站式協作平台，並透過嚴格的零病史隱私防火牆，合規串聯社區健保藥局 B2B2C 服務。
 
@@ -115,8 +119,8 @@ npm run lint    # 執行 ESLint 程式碼檢查
 ## 🧪 內建角色切換測試（Demo Sandbox）
 
 畫面右上角／選單內建**測試角色切換器**，無須重新註冊即可一鍵體驗不同權限視角：
-* **家庭照護端**：切換主照顧者、共同照顧者、高齡長輩與就醫本人，驗證病史本人確認、高齡大字模式與慢箋 `409` 防重複領藥。
-* **合作藥局端**：切換至合作藥師，體驗 B2B 優惠券核銷與門市知識庫管理。
+* **家庭照護端（5 位家庭角色）**：包含林雅婷（主照顧者）、林志豪（共同照顧者）、林阿公（就醫本人）、林阿嬤（隔代照護）、陳志明（輪流領藥），可完整驗證病史本人確認、高齡大字模式與慢箋 `409` 防重複領藥。
+* **合作藥局端（B2B 藥師）**：切換至合作藥師視角，體驗 QR Code 優惠券核銷、轉換漏斗與門市知識庫管理。
 
 ---
 
