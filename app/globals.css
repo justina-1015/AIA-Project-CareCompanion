@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    height: 100dvh;
+    max-width: 100vw;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #f7f4ee;
+    color: #24313c;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+
+  img,
+  svg,
+  video,
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: #4a6b82;
+  }
+}
+
+/* Elder-friendly high-legibility accessibility scale (20px base + relaxed leading, safe at 360px) */
+html.elder-mode {
+  font-size: 20px;
+}
+
+.elder-mode {
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.elder-mode .text-xs {
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.elder-mode .text-sm {
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.elder-mode .text-base {
+  font-size: 1rem;
+  line-height: 1.72;
+}
+
+.elder-mode p,
+.elder-mode li,
+.elder-mode dd,
+.elder-mode dt,
+.elder-mode label,
+.elder-mode input,
+.elder-mode textarea,
+.elder-mode select,
+.elder-mode button {
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+/* Prevent top header controls from wrapping or crushing on 360px screens in Elder Mode */
+.elder-mode .header-single-line {
+  font-size: 0.85rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Keep 7-day horizontal week strip strictly single-row and crisp on 360px screens in Elder Mode */
+.elder-mode .week-strip-weekday {
+  font-size: 0.65rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.elder-mode .week-strip-day {
+  font-size: 0.85rem;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area helper for mobile bottom app bar */
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 8px);
+}
+
+/* Hide scrollbars cleanly for horizontal caree chip rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

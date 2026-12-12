@@ -1,0 +1,10 @@
+{
+  "name": "Remix 好家在 CareCompanion",
+  "description": "全齡家庭陪診與用藥領藥協作服務：整合選填自述病史與本人確認、日常語音觀察紀錄、AI 陪診前準備提問、陪診錄音一鍵轉摘要與下次回診偵測、慢箋追蹤與合規社區藥局媒合。",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
