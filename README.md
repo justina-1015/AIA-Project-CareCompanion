@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/app-icon.png" alt="好家在 CareCompanion App Icon" width="110" />
+  <img src="./public/app-icon.jpeg" alt="好家在 CareCompanion App Icon" width="110" />
   <h1>好家在 CareCompanion</h1>
   <p><strong>全齡家庭陪診與用藥領藥協作服務</strong> — 讓輪班陪診不漏接、慢箋領藥不撲空。</p>
 
